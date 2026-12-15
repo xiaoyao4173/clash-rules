@@ -1,0 +1,45 @@
+# 高风控服务域名集（走 链式纽约 ISP 出口：美国ISP出口）
+# 仅包含公开域名，不含任何节点、密码或隐私信息。
+# Mihomo rule-providers 格式：behavior: domain（'+.' 等价于 DOMAIN-SUFFIX）
+payload:
+  # --- Claude / Anthropic ---
+  - '+.claude.ai'
+  - '+.claude.com'
+  - '+.anthropic.com'
+  - '+.claudeusercontent.com'
+  - '+.challenges.cloudflare.com'
+
+  # --- OpenAI / ChatGPT / Sora ---
+  - '+.chatgpt.com'
+  - '+.openai.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  - '+.sora.com'
+  - '+.arkoselabs.com'
+
+  # --- Google / Gemini / Antigravity / Labs / Flow / NotebookLM ---
+  - '+.google.com'
+  - '+.google'
+  - '+.withgoogle.com'
+  - '+.googleapis.com'
+  - '+.gstatic.com'
+  - '+.googleusercontent.com'
+  - '+.ggpht.com'
+  - '+.gvt1.com'
+
+  # --- 其他高风控 AI 与开发服务 ---
+  - '+.perplexity.ai'
+  - '+.cursor.com'
+  - '+.cursor.sh'
+  - '+.grok.com'
+  - '+.x.ai'
+  - '+.midjourney.com'
+  - '+.githubcopilot.com'
+
+  # --- 社交与职场高风控平台 ---
+  - '+.linkedin.com'
+  - '+.licdn.com'
+  - '+.reddit.com'
+  - '+.redd.it'
+  - '+.x.com'
+  - '+.twitter.com'

@@ -1,0 +1,32 @@
+# 大流量与流媒体域名集（走 高速机场出口，位于 isp-strict 之前）
+# 仅包含公开域名，不含任何节点、密码或隐私信息。
+# Mihomo rule-providers 格式：behavior: domain（'+.' 等价于 DOMAIN-SUFFIX）
+payload:
+  # --- 视频与流媒体 ---
+  - '+.youtube.com'
+  - '+.youtu.be'
+  - '+.googlevideo.com'
+  - '+.ytimg.com'
+  - '+.netflix.com'
+  - '+.nflxvideo.net'
+  - '+.disneyplus.com'
+  - '+.twitch.tv'
+  - '+.tiktok.com'
+  - '+.tiktokcdn.com'
+  - '+.spotify.com'
+
+  # --- 游戏与语音 ---
+  - '+.steamcontent.com'
+  - '+.steampowered.com'
+  - '+.steamserver.net'
+  - '+.epicgames.com'
+  - '+.discord.com'
+  - '+.discord.gg'
+
+  # --- 大文件下载与辅助服务 ---
+  - '+.cdn.cloudflare.net'
+  - '+.objects.githubusercontent.com'
+  - '+.release-assets.githubusercontent.com'
+  - '+.mega.nz'
+  - '+.intercom.io'
+  - '+.openrouter.ai'
