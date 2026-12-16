@@ -7,7 +7,13 @@ payload:
   - '+.claude.com'
   - '+.anthropic.com'
   - '+.claudeusercontent.com'
-  - '+.challenges.cloudflare.com'
+
+  # --- Cloudflare 与人机验证防分裂（全子域走同一纽约 ISP） ---
+  - '+.cloudflare.com'
+  - '+.cloudflareinsights.com'
+  - '+.arkoselabs.com'
+  - '+.funcaptcha.com'
+  - '+.auth0.com'
 
   # --- OpenAI / ChatGPT / Sora ---
   - '+.chatgpt.com'
@@ -15,7 +21,6 @@ payload:
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
   - '+.sora.com'
-  - '+.arkoselabs.com'
 
   # --- Google / Gemini / Antigravity / Labs / Flow / NotebookLM ---
   - '+.google.com'
@@ -43,3 +48,13 @@ payload:
   - '+.redd.it'
   - '+.x.com'
   - '+.twitter.com'
+
+  # --- 常用 IP 与防泄露检测站（便于直接检验纽约 ISP 出口） ---
+  - '+.ipinfo.io'
+  - '+.ipify.org'
+  - '+.browserleaks.com'
+  - '+.ipleak.net'
+  - '+.whoer.net'
+  - '+.scamalytics.com'
+  - '+.ping0.cc'
+  - '+.ipcheck.ing'
