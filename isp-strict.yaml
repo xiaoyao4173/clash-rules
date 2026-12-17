@@ -8,6 +8,10 @@ payload:
   - '+.anthropic.com'
   - '+.claudeusercontent.com'
 
+  # --- Stripe ---
+  - '+.stripe.com'
+  - '+.stripe.network'
+
   # --- Cloudflare 与人机验证防分裂（全子域走同一纽约 ISP） ---
   - '+.cloudflare.com'
   - '+.cloudflareinsights.com'
