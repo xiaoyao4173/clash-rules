@@ -1,0 +1,6 @@
+# 国内直连加速域名集（走 DIRECT，位于分流规则最前）
+# 仅包含纯下载/CDN 公开域名，不含任何隐私或高风控服务。
+# Mihomo rule-providers 格式：behavior: domain
+payload:
+  # --- Google Play 国内直连边缘 CDN（解析为中国移动等国内 IP，海外节点无法回连） ---
+  - '+.xn--ngstr-lra8j.com'
