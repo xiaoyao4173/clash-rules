@@ -30,7 +30,6 @@ payload:
   - '+.gstatic.com'
   - '+.googleusercontent.com'
   - '+.ggpht.com'
-  - '+.gvt1.com'
 
   # --- 其他高风控 AI 与开发服务 ---
   - '+.perplexity.ai'
