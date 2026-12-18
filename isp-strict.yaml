@@ -18,6 +18,7 @@ payload:
   - '+.arkoselabs.com'
   - '+.funcaptcha.com'
   - '+.auth0.com'
+  - 'inquiry.withpersona.com'
 
   # --- OpenAI / ChatGPT / Sora ---
   - '+.chatgpt.com'
