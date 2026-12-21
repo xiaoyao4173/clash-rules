@@ -46,3 +46,10 @@ payload:
   - '+.byteoversea.com'
   - '+.ibytedtos.com'
   - '+.ttwstatic.com'
+
+  # --- Apple / iCloud（对齐西雅图美西时区 ISP；大文件下载由 direct-fast 截流直连） ---
+  - '+.apple.com'
+  - '+.icloud.com'
+  - '+.icloud-content.com'
+  - '+.apple-cloudkit.com'
+  - '+.me.com'
