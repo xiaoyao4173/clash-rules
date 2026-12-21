@@ -1,0 +1,37 @@
+# 社交媒体独立 ISP 域名集（走 链式社媒 ISP 出口：美国ISP-社媒出口）
+# 仅包含公开域名，不含任何节点、密码或隐私信息。
+# Mihomo rule-providers 格式：behavior: domain（'+.' 等价于 DOMAIN-SUFFIX）
+payload:
+  # --- Facebook / Meta ---
+  - '+.facebook.com'
+  - '+.facebook.net'
+  - '+.fb.com'
+  - '+.fb.me'
+  - '+.fbcdn.net'
+  - '+.fbsbx.com'
+  - '+.messenger.com'
+  - '+.m.me'
+  - '+.meta.com'
+
+  # --- WhatsApp & WhatsApp Business ---
+  - '+.whatsapp.com'
+  - '+.whatsapp.net'
+  - '+.wa.me'
+  - '+.whatsapp.biz'
+
+  # --- Instagram ---
+  - '+.instagram.com'
+  - '+.cdninstagram.com'
+  - '+.ig.me'
+
+  # --- Reddit ---
+  - '+.reddit.com'
+  - '+.redd.it'
+  - '+.redditstatic.com'
+  - '+.redditmedia.com'
+
+  # --- X / Twitter ---
+  - '+.x.com'
+  - '+.twitter.com'
+  - '+.twimg.com'
+  - '+.t.co'

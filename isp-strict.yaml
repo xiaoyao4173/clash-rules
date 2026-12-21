@@ -45,13 +45,9 @@ payload:
   - '+.midjourney.com'
   - '+.githubcopilot.com'
 
-  # --- 社交与职场高风控平台 ---
+  # --- 职场高风控平台 ---
   - '+.linkedin.com'
   - '+.licdn.com'
-  - '+.reddit.com'
-  - '+.redd.it'
-  - '+.x.com'
-  - '+.twitter.com'
 
   # --- TikTok（全链路锁纽约 ISP，防 API/CDN 分裂） ---
   - '+.tiktok.com'
@@ -63,17 +59,6 @@ payload:
   - '+.byteoversea.com'
   - '+.ibytedtos.com'
   - '+.ttwstatic.com'
-
-  # --- Facebook / Meta（全链路锁纽约 ISP，防账号中心/CDN 分裂） ---
-  - '+.facebook.com'
-  - '+.facebook.net'
-  - '+.fb.com'
-  - '+.fb.me'
-  - '+.fbcdn.net'
-  - '+.fbsbx.com'
-  - '+.messenger.com'
-  - '+.m.me'
-  - '+.meta.com'
 
   # --- 常用 IP 与防泄露检测站（便于直接检验纽约 ISP 出口） ---
   - '+.ipinfo.io'
