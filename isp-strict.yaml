@@ -53,6 +53,17 @@ payload:
   - '+.x.com'
   - '+.twitter.com'
 
+  # --- TikTok（全链路锁纽约 ISP，防 API/CDN 分裂） ---
+  - '+.tiktok.com'
+  - '+.tiktokv.com'
+  - '+.tiktokv.us'
+  - '+.tiktokcdn.com'
+  - '+.tiktokcdn-us.com'
+  - '+.musical.ly'
+  - '+.byteoversea.com'
+  - '+.ibytedtos.com'
+  - '+.ttwstatic.com'
+
   # --- 常用 IP 与防泄露检测站（便于直接检验纽约 ISP 出口） ---
   - '+.ipinfo.io'
   - '+.ipify.org'

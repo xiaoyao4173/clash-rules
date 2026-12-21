@@ -11,8 +11,6 @@ payload:
   - '+.nflxvideo.net'
   - '+.disneyplus.com'
   - '+.twitch.tv'
-  - '+.tiktok.com'
-  - '+.tiktokcdn.com'
   - '+.spotify.com'
 
   # --- 游戏与语音 ---
