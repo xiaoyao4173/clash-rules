@@ -35,3 +35,14 @@ payload:
   - '+.twitter.com'
   - '+.twimg.com'
   - '+.t.co'
+
+  # --- TikTok ---
+  - '+.tiktok.com'
+  - '+.tiktokv.com'
+  - '+.tiktokv.us'
+  - '+.tiktokcdn.com'
+  - '+.tiktokcdn-us.com'
+  - '+.musical.ly'
+  - '+.byteoversea.com'
+  - '+.ibytedtos.com'
+  - '+.ttwstatic.com'
