@@ -33,3 +33,10 @@ payload:
   - 'dl-ssl.google.com'
   - 'play-lh.googleusercontent.com'
   - 'connectivitycheck.gstatic.com'
+
+  # --- Apple / iCloud（走高速机场出口；大文件下载由 direct-fast 截流直连） ---
+  - '+.apple.com'
+  - '+.icloud.com'
+  - '+.icloud-content.com'
+  - '+.apple-cloudkit.com'
+  - '+.me.com'
