@@ -4,3 +4,9 @@
 payload:
   # --- Google Play 国内直连边缘 CDN（解析为中国移动等国内 IP，海外节点无法回连） ---
   - '+.xn--ngstr-lra8j.com'
+
+  # --- Apple 纯安装包与系统更新下载 CDN（排在 isp-strict 前截流，避免大文件拖慢 ISP） ---
+  - 'iosapps.itunes.apple.com'
+  - 'osxapps.itunes.apple.com'
+  - 'updates.cdn-apple.com'
+  - 'updates-http.cdn-apple.com'

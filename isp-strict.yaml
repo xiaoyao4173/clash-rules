@@ -49,6 +49,10 @@ payload:
   - '+.linkedin.com'
   - '+.licdn.com'
 
+  # --- Apple（美区 Apple ID / App Store 内购 / iCloud 账号锁美国 ISP；大文件下载由 direct-fast 截流直连） ---
+  - '+.apple.com'
+  - '+.icloud.com'
+
   # --- 常用 IP 与防泄露检测站（便于直接检验纽约 ISP 出口） ---
   - '+.ipinfo.io'
   - '+.ipify.org'
