@@ -64,6 +64,17 @@ payload:
   - '+.ibytedtos.com'
   - '+.ttwstatic.com'
 
+  # --- Facebook / Meta（全链路锁纽约 ISP，防账号中心/CDN 分裂） ---
+  - '+.facebook.com'
+  - '+.facebook.net'
+  - '+.fb.com'
+  - '+.fb.me'
+  - '+.fbcdn.net'
+  - '+.fbsbx.com'
+  - '+.messenger.com'
+  - '+.m.me'
+  - '+.meta.com'
+
   # --- 常用 IP 与防泄露检测站（便于直接检验纽约 ISP 出口） ---
   - '+.ipinfo.io'
   - '+.ipify.org'
