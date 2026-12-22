@@ -12,6 +12,7 @@ payload:
   - '+.messenger.com'
   - '+.m.me'
   - '+.meta.com'
+  - '+.muse.ai'
 
   # --- WhatsApp & WhatsApp Business ---
   - '+.whatsapp.com'
