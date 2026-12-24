@@ -47,3 +47,28 @@ payload:
   - '+.byteoversea.com'
   - '+.ibytedtos.com'
   - '+.ttwstatic.com'
+
+  # --- Telegram（客户端直连 IP 的部分由本机 IP-CIDR 规则覆盖） ---
+  - '+.telegram.org'
+  - '+.telegram.me'
+  - '+.t.me'
+  - '+.telegram.dog'
+  - '+.telegra.ph'
+  - '+.telesco.pe'
+  - '+.tdesktop.com'
+  - '+.cdn-telegram.org'
+
+  # --- Snapchat ---
+  - '+.snapchat.com'
+  - '+.snap.com'
+  - '+.sc-cdn.net'
+  - '+.snapkit.com'
+  - '+.sc-static.net'
+  - '+.sc-gw.com'
+  - '+.sc-prod.net'
+  - '+.snapads.com'
+
+  # --- LinkedIn ---
+  - '+.linkedin.com'
+  - '+.licdn.com'
+  - '+.lnkd.in'
