@@ -7,6 +7,15 @@ payload:
   - '+.claude.com'
   - '+.anthropic.com'
   - '+.claudeusercontent.com'
+  - '+.clau.de'
+  - '+.claudemcpclient.com'
+  - '+.claudemcpcontent.com'
+  - '+.claude.app'
+  - '+.claude.dev'
+  - '+.claude.site'
+  - '+.anthropic.team'
+  - 'o1158394.ingest.us.sentry.io'
+  - 'http-intake.logs.us5.datadoghq.com'
 
   # --- Stripe ---
   - '+.stripe.com'
@@ -20,12 +29,27 @@ payload:
   - '+.auth0.com'
   - 'inquiry.withpersona.com'
 
+  # --- 通用 AI 鉴权 / 灰度开关 / 客服防分裂 ---
+  - '+.workos.com'
+  - '+.statsig.com'
+  - '+.statsigapi.net'
+  - '+.featuregates.org'
+  - '+.featureassets.org'
+  - '+.intercom.io'
+
   # --- OpenAI / ChatGPT / Sora ---
   - '+.chatgpt.com'
   - '+.openai.com'
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
   - '+.sora.com'
+  - '+.chat.com'
+  - '+.chatgpt.livekit.cloud'
+  - '+.oaistatsig.com'
+  - '+.openai.org'
+  - '+.searchgpt.com'
+  - 'cdn.openaimerge.com'
+  - 'o33249.ingest.sentry.io'
 
   # --- Google / Gemini / Antigravity / Labs / Flow / NotebookLM ---
   - '+.google.com'
@@ -35,11 +59,20 @@ payload:
   - '+.gstatic.com'
   - '+.googleusercontent.com'
   - '+.ggpht.com'
+  - '+.antigravity-unleash.goog'
+  - '+.ai.google.dev'
+  - '+.ai.studio'
 
   # --- 其他高风控 AI 与开发服务 ---
   - '+.perplexity.ai'
+  - '+.pplx.ai'
+  - '+.perplexity.com'
   - '+.cursor.com'
   - '+.cursor.sh'
+  - '+.cursorapi.com'
+  - '+.cursor-cdn.com'
+  - '+.cursorvm.com'
+  - '+.anysphere.inc'
   - '+.grok.com'
   - '+.x.ai'
   - '+.midjourney.com'
