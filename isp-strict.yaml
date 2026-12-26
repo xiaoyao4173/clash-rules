@@ -21,6 +21,9 @@ payload:
   - '+.stripe.com'
   - '+.stripe.network'
 
+  # --- Tello（美国运营商，注册与付款） ---
+  - '+.tello.com'
+
   # --- Cloudflare 与人机验证防分裂（全子域走同一纽约 ISP） ---
   - '+.cloudflare.com'
   - '+.cloudflareinsights.com'
